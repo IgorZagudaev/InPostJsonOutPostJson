@@ -1,0 +1,26 @@
+### Создать корт
+POST http://localhost:8080/court
+Content-Type: application/json
+
+{
+  "name": "be be",
+  "description": "bu bu bu"
+}
+
+### Получить все корты
+GET http://localhost:8080/court
+
+### Получить корт по ID
+GET http://localhost:8080/court/5
+
+### Обновить корт
+PUT http://localhost:8080/court/5
+Content-Type: application/json
+
+{
+  "name": "be be",
+  "description": "busy busy busy"
+}
+
+### Удалить корт
+DELETE http://localhost:8080/court/1

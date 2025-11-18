@@ -1,0 +1,128 @@
+2025-11-18 14:55:35.528 [main] INFO  r.p.I.InPostJsonOutPostJsonApplication - Starting InPostJsonOutPostJsonApplication using Java 21 with PID 10748 (D:\_projects\_pet\InPostJsonOutPostJson\target\classes started by Игорь in D:\_projects\_pet\InPostJsonOutPostJson)
+2025-11-18 14:55:35.538 [main] INFO  r.p.I.InPostJsonOutPostJsonApplication - The following 1 profile is active: "dev"
+2025-11-18 14:55:37.568 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-11-18 14:55:37.571 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-18 14:55:37.819 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 226 ms. Found 1 JPA repository interface.
+2025-11-18 14:55:37.843 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-11-18 14:55:37.845 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-11-18 14:55:37.872 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface ru.pet.InPostJsonOutPostJson.domain.repositories.CourtRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-11-18 14:55:37.872 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2025-11-18 14:55:38.897 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-18 14:55:38.915 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-18 14:55:38.917 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-11-18 14:55:39.014 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-11-18 14:55:39.015 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3406 ms
+2025-11-18 14:55:40.971 [main] INFO  o.s.o.j.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-18 14:55:41.020 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-18 14:55:41.403 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@32ddcca
+2025-11-18 14:55:41.404 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-18 14:55:42.623 [main] INFO  o.s.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-18 14:55:43.240 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-18 14:55:43.329 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-11-18 14:55:44.370 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 14 endpoints beneath base path '/actuator'
+2025-11-18 14:55:44.491 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-11-18 14:55:44.511 [main] INFO  r.p.I.InPostJsonOutPostJsonApplication - Started InPostJsonOutPostJsonApplication in 9.785 seconds (process running for 10.416)
+2025-11-18 15:03:17.287 [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-18 15:03:17.288 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-18 15:03:17.290 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-11-18 15:03:19.023 [http-nio-8080-exec-8] INFO  org.springdoc.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 377 ms
+2025-11-18 15:04:34.009 [http-nio-8080-exec-5] INFO  RedisLockingController - Updating with locking court by id: 1
+2025-11-18 15:04:34.023 [http-nio-8080-exec-5] INFO  r.p.I.domain.services.locking.RedisLockingManager - Locked has been acquired for key lock:court:1, lockId ee6964aa-daf4-4511-935f-d0016e3eaa87
+2025-11-18 15:04:34.602 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - select ce1_0.id,ce1_0.created_at,ce1_0.description,ce1_0.name,ce1_0.updated_at from court ce1_0 where ce1_0.id=?
+2025-11-18 15:04:34.651 [http-nio-8080-exec-5] INFO  RedisLockingController - Product has been updated
+2025-11-18 15:04:34.652 [http-nio-8080-exec-5] INFO  r.p.I.domain.services.locking.RedisLockingManager - try unlock for key lock:court:1, lockId ee6964aa-daf4-4511-935f-d0016e3eaa87
+2025-11-18 15:04:34.702 [http-nio-8080-exec-5] INFO  r.p.I.domain.services.locking.RedisLockingManager - result = 1
+2025-11-18 15:04:34.702 [http-nio-8080-exec-5] INFO  r.p.I.domain.services.locking.RedisLockingManager - lock HAS BEEN released for key lock:court:1, lockId ee6964aa-daf4-4511-935f-d0016e3eaa87
+2025-11-18 15:04:48.541 [http-nio-8080-exec-3] INFO  RedisLockingController - Updating with locking court by id: 1
+2025-11-18 15:04:48.543 [http-nio-8080-exec-3] INFO  r.p.I.domain.services.locking.RedisLockingManager - Locked has been acquired for key lock:court:1, lockId 43801355-7f7a-4990-b342-0151bae943a8
+2025-11-18 15:04:49.046 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - select ce1_0.id,ce1_0.created_at,ce1_0.description,ce1_0.name,ce1_0.updated_at from court ce1_0 where ce1_0.id=?
+2025-11-18 15:04:49.047 [http-nio-8080-exec-3] INFO  RedisLockingController - Product has been updated
+2025-11-18 15:04:49.048 [http-nio-8080-exec-3] INFO  r.p.I.domain.services.locking.RedisLockingManager - try unlock for key lock:court:1, lockId 43801355-7f7a-4990-b342-0151bae943a8
+2025-11-18 15:04:49.050 [http-nio-8080-exec-3] INFO  r.p.I.domain.services.locking.RedisLockingManager - result = 1
+2025-11-18 15:04:49.050 [http-nio-8080-exec-3] INFO  r.p.I.domain.services.locking.RedisLockingManager - lock HAS BEEN released for key lock:court:1, lockId 43801355-7f7a-4990-b342-0151bae943a8
+2025-11-18 15:04:56.209 [http-nio-8080-exec-7] INFO  RedisLockingController - Updating with locking court by id: 1
+2025-11-18 15:04:56.212 [http-nio-8080-exec-7] INFO  r.p.I.domain.services.locking.RedisLockingManager - Locked has been acquired for key lock:court:1, lockId ef0753d3-02f1-4079-a339-daf5cae02989
+2025-11-18 15:04:56.722 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - select ce1_0.id,ce1_0.created_at,ce1_0.description,ce1_0.name,ce1_0.updated_at from court ce1_0 where ce1_0.id=?
+2025-11-18 15:04:56.727 [http-nio-8080-exec-7] INFO  RedisLockingController - Product has been updated
+2025-11-18 15:04:56.727 [http-nio-8080-exec-7] INFO  r.p.I.domain.services.locking.RedisLockingManager - try unlock for key lock:court:1, lockId ef0753d3-02f1-4079-a339-daf5cae02989
+2025-11-18 15:04:56.733 [http-nio-8080-exec-7] INFO  r.p.I.domain.services.locking.RedisLockingManager - result = 1
+2025-11-18 15:04:56.733 [http-nio-8080-exec-7] INFO  r.p.I.domain.services.locking.RedisLockingManager - lock HAS BEEN released for key lock:court:1, lockId ef0753d3-02f1-4079-a339-daf5cae02989
+2025-11-18 15:05:11.673 [http-nio-8080-exec-6] INFO  RedisLockingController - Updating with locking court by id: 1
+2025-11-18 15:05:11.678 [http-nio-8080-exec-6] INFO  r.p.I.domain.services.locking.RedisLockingManager - Locked has been acquired for key lock:court:1, lockId dd09f861-fb7f-4f28-b3cc-08cc22b89f0d
+2025-11-18 15:05:12.195 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - select ce1_0.id,ce1_0.created_at,ce1_0.description,ce1_0.name,ce1_0.updated_at from court ce1_0 where ce1_0.id=?
+2025-11-18 15:05:12.201 [http-nio-8080-exec-6] INFO  RedisLockingController - Product has been updated
+2025-11-18 15:05:12.201 [http-nio-8080-exec-6] INFO  r.p.I.domain.services.locking.RedisLockingManager - try unlock for key lock:court:1, lockId dd09f861-fb7f-4f28-b3cc-08cc22b89f0d
+2025-11-18 15:05:12.207 [http-nio-8080-exec-6] INFO  r.p.I.domain.services.locking.RedisLockingManager - result = 1
+2025-11-18 15:05:12.208 [http-nio-8080-exec-6] INFO  r.p.I.domain.services.locking.RedisLockingManager - lock HAS BEEN released for key lock:court:1, lockId dd09f861-fb7f-4f28-b3cc-08cc22b89f0d
+2025-11-18 15:06:03.665 [http-nio-8080-exec-8] INFO  RedisLockingController - Updating with locking court by id: 1
+2025-11-18 15:06:03.667 [http-nio-8080-exec-8] INFO  r.p.I.domain.services.locking.RedisLockingManager - Locked has been acquired for key lock:court:1, lockId c8032f50-886d-4b71-8a9f-c172aaa62c2c
+2025-11-18 15:06:08.676 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - select ce1_0.id,ce1_0.created_at,ce1_0.description,ce1_0.name,ce1_0.updated_at from court ce1_0 where ce1_0.id=?
+2025-11-18 15:06:08.677 [http-nio-8080-exec-8] INFO  RedisLockingController - Product has been updated
+2025-11-18 15:06:08.677 [http-nio-8080-exec-8] INFO  r.p.I.domain.services.locking.RedisLockingManager - try unlock for key lock:court:1, lockId c8032f50-886d-4b71-8a9f-c172aaa62c2c
+2025-11-18 15:06:08.679 [http-nio-8080-exec-8] INFO  r.p.I.domain.services.locking.RedisLockingManager - result = 1
+2025-11-18 15:06:08.679 [http-nio-8080-exec-8] INFO  r.p.I.domain.services.locking.RedisLockingManager - lock HAS BEEN released for key lock:court:1, lockId c8032f50-886d-4b71-8a9f-c172aaa62c2c
+2025-11-18 15:06:12.174 [http-nio-8080-exec-1] INFO  RedisLockingController - Updating with locking court by id: 1
+2025-11-18 15:06:12.176 [http-nio-8080-exec-1] INFO  r.p.I.domain.services.locking.RedisLockingManager - Locked has been acquired for key lock:court:1, lockId c966004c-bd60-4988-b936-9e003471912f
+2025-11-18 15:06:17.187 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - select ce1_0.id,ce1_0.created_at,ce1_0.description,ce1_0.name,ce1_0.updated_at from court ce1_0 where ce1_0.id=?
+2025-11-18 15:06:17.196 [http-nio-8080-exec-1] INFO  RedisLockingController - Product has been updated
+2025-11-18 15:06:17.197 [http-nio-8080-exec-1] INFO  r.p.I.domain.services.locking.RedisLockingManager - try unlock for key lock:court:1, lockId c966004c-bd60-4988-b936-9e003471912f
+2025-11-18 15:06:17.205 [http-nio-8080-exec-1] INFO  r.p.I.domain.services.locking.RedisLockingManager - result = 1
+2025-11-18 15:06:17.206 [http-nio-8080-exec-1] INFO  r.p.I.domain.services.locking.RedisLockingManager - lock HAS BEEN released for key lock:court:1, lockId c966004c-bd60-4988-b936-9e003471912f
+2025-11-18 15:06:46.111 [http-nio-8080-exec-2] INFO  RedisLockingController - Updating with locking court by id: 1
+2025-11-18 15:06:46.113 [http-nio-8080-exec-2] INFO  r.p.I.domain.services.locking.RedisLockingManager - Locked has been acquired for key lock:court:1, lockId b267af36-1070-40c3-810b-a5bbf8647ed8
+2025-11-18 15:06:52.992 [http-nio-8080-exec-5] INFO  RedisLockingController - Updating with locking court by id: 1
+2025-11-18 15:06:52.995 [http-nio-8080-exec-5] INFO  RedisLockingController - record is locking
+2025-11-18 15:07:04.245 [http-nio-8080-exec-3] INFO  RedisLockingController - Updating with locking court by id: 1
+2025-11-18 15:07:04.247 [http-nio-8080-exec-3] INFO  RedisLockingController - record is locking
+2025-11-18 15:07:36.124 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - select ce1_0.id,ce1_0.created_at,ce1_0.description,ce1_0.name,ce1_0.updated_at from court ce1_0 where ce1_0.id=?
+2025-11-18 15:07:36.130 [http-nio-8080-exec-2] INFO  RedisLockingController - Product has been updated
+2025-11-18 15:07:36.131 [http-nio-8080-exec-2] INFO  r.p.I.domain.services.locking.RedisLockingManager - try unlock for key lock:court:1, lockId b267af36-1070-40c3-810b-a5bbf8647ed8
+2025-11-18 15:07:36.139 [http-nio-8080-exec-2] INFO  r.p.I.domain.services.locking.RedisLockingManager - result = 1
+2025-11-18 15:07:36.139 [http-nio-8080-exec-2] INFO  r.p.I.domain.services.locking.RedisLockingManager - lock HAS BEEN released for key lock:court:1, lockId b267af36-1070-40c3-810b-a5bbf8647ed8
+2025-11-18 15:08:01.052 [http-nio-8080-exec-7] INFO  RedisLockingController - Updating with locking court by id: 1
+2025-11-18 15:08:01.054 [http-nio-8080-exec-7] INFO  r.p.I.domain.services.locking.RedisLockingManager - Locked has been acquired for key lock:court:1, lockId 478897d8-0dac-419c-9f93-6410a986c39a
+2025-11-18 15:08:06.059 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - select ce1_0.id,ce1_0.created_at,ce1_0.description,ce1_0.name,ce1_0.updated_at from court ce1_0 where ce1_0.id=?
+2025-11-18 15:08:06.063 [http-nio-8080-exec-7] INFO  RedisLockingController - Product has been updated
+2025-11-18 15:08:06.064 [http-nio-8080-exec-7] INFO  r.p.I.domain.services.locking.RedisLockingManager - try unlock for key lock:court:1, lockId 478897d8-0dac-419c-9f93-6410a986c39a
+2025-11-18 15:08:06.068 [http-nio-8080-exec-7] INFO  r.p.I.domain.services.locking.RedisLockingManager - result = 1
+2025-11-18 15:08:06.068 [http-nio-8080-exec-7] INFO  r.p.I.domain.services.locking.RedisLockingManager - lock HAS BEEN released for key lock:court:1, lockId 478897d8-0dac-419c-9f93-6410a986c39a
+2025-11-18 15:13:15.894 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-18 15:13:15.901 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-11-18 15:13:15.918 [SpringApplicationShutdownHook] INFO  o.s.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-18 15:13:15.922 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-11-18 15:13:15.933 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-11-18 15:13:21.076 [main] INFO  r.p.I.InPostJsonOutPostJsonApplication - Starting InPostJsonOutPostJsonApplication using Java 21 with PID 12188 (D:\_projects\_pet\InPostJsonOutPostJson\target\classes started by Игорь in D:\_projects\_pet\InPostJsonOutPostJson)
+2025-11-18 15:13:21.080 [main] INFO  r.p.I.InPostJsonOutPostJsonApplication - The following 1 profile is active: "dev"
+2025-11-18 15:13:23.097 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-11-18 15:13:23.099 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-18 15:13:23.374 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 242 ms. Found 1 JPA repository interface.
+2025-11-18 15:13:23.411 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-11-18 15:13:23.413 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-11-18 15:13:23.440 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface ru.pet.InPostJsonOutPostJson.domain.repositories.CourtRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-11-18 15:13:23.441 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+2025-11-18 15:13:24.552 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-18 15:13:24.580 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-18 15:13:24.581 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-11-18 15:13:24.669 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-11-18 15:13:24.670 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3518 ms
+2025-11-18 15:13:26.504 [main] INFO  o.s.o.j.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-18 15:13:26.532 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-18 15:13:26.798 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@55202ba6
+2025-11-18 15:13:26.801 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-18 15:13:28.051 [main] INFO  o.s.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-18 15:13:28.609 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-18 15:13:28.684 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-11-18 15:13:29.618 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 14 endpoints beneath base path '/actuator'
+2025-11-18 15:13:29.726 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-11-18 15:13:29.745 [main] INFO  r.p.I.InPostJsonOutPostJsonApplication - Started InPostJsonOutPostJsonApplication in 9.363 seconds (process running for 9.903)
+2025-11-18 15:13:44.090 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-18 15:13:44.090 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-18 15:13:44.092 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-11-18 15:13:45.217 [http-nio-8080-exec-4] INFO  org.springdoc.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 288 ms
+2025-11-18 15:13:58.141 [http-nio-8080-exec-5] INFO  RedisLockingController - Updating with locking court by id: 1
+2025-11-18 15:13:58.150 [http-nio-8080-exec-5] INFO  r.p.I.domain.services.locking.RedisLockingManager - Locked has been acquired for key lock:court:1, lockId 048fbd2b-959d-4077-bd51-60d3523ad7b3
+2025-11-18 15:13:58.721 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - select ce1_0.id,ce1_0.created_at,ce1_0.description,ce1_0.name,ce1_0.updated_at from court ce1_0 where ce1_0.id=?
+2025-11-18 15:13:58.766 [http-nio-8080-exec-5] INFO  RedisLockingController - Product has been updated
+2025-11-18 15:13:58.767 [http-nio-8080-exec-5] INFO  r.p.I.domain.services.locking.RedisLockingManager - try unlock for key lock:court:1, lockId 048fbd2b-959d-4077-bd51-60d3523ad7b3
+2025-11-18 15:13:58.814 [http-nio-8080-exec-5] INFO  r.p.I.domain.services.locking.RedisLockingManager - result = 1
+2025-11-18 15:13:58.815 [http-nio-8080-exec-5] INFO  r.p.I.domain.services.locking.RedisLockingManager - lock HAS BEEN released for key lock:court:1, lockId 048fbd2b-959d-4077-bd51-60d3523ad7b3
